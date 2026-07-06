@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>boooleans bat ball stump cricket game </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>BAT BALL STUMP </h1>
+    <button onclick="
+      
+      let randomNumber = Math.random () * 3
+     let computerChoice;
+    if (randomNumber > 0 && randomNumber <= 1) {
+     computerChoice = 'bat';
+      //console.log('computer choice is bat');
+    }else if(randomNumber > 1 && randomNumber <= 2){
+     computerChoice='Ball';
+      //  console.log('computer choice is Ball');
+
+    }else{
+         computerChoice ='stump';
+       // console.log('computer choice is Stump');
+    }
+     computerChoiceMsg = `computer choice is ${computerChoice}`;
+     let resultMsg;
+    if(computerChoice === 'Ball'){
+    resultMsg =` user is win`;
+    }else if (computerChoice === 'bat'){
+       resultMsg=`ti's is a tie  `;
+    }else if(computerChoice === 'stump'){
+       resultMsg=`COMPUTER IS win`;
+    }
+     alert(`you have chose bat.computerChoice is  ${computerChoiceMsg} and ${resultMsg}`);
+    
+    
+    
+    ">BAT</button>
+    <button  onclick="
+      
+      let randomNumber = Math.random () * 3
+     let computerChoice;
+    if (randomNumber > 0 && randomNumber <= 1) {
+     computerChoice = 'bat';
+      //console.log('computer choice is bat');
+    }else if(randomNumber > 1 && randomNumber <= 2){
+     computerChoice='Ball';
+      //  console.log('computer choice is Ball');
+
+    }else{
+         computerChoice ='stump';
+       // console.log('computer choice is Stump');
+    }
+     computerChoiceMsg = `computer choice is ${computerChoice}`;
+     let resultMsg;
+    if(computerChoice === 'Ball'){
+    resultMsg =` ti's is a tie `;
+    }else if (computerChoice === 'bat'){
+       resultMsg=` computer is win  `;
+    }else if(computerChoice === 'stump'){
+       resultMsg=` user is win  `;
+    }
+     alert(`you have chosen Ball .computerChoice is  ${computerChoiceMsg} and ${resultMsg}`);
+    
+    
+    
+    ">BALL</button>
+    <button   onclick="
+      
+      let randomNumber = Math.random () * 3
+     let computerChoice;
+    if (randomNumber > 0 && randomNumber <= 1) {
+     computerChoice = 'bat';
+      //console.log('computer choice is bat');
+    }else if(randomNumber > 1 && randomNumber <= 2){
+     computerChoice='Ball';
+      //  console.log('computer choice is Ball');
+
+    }else{
+         computerChoice ='stump';
+       // console.log('computer choice is Stump');
+    }
+     computerChoiceMsg = `computer choice is ${computerChoice}`;
+     let resultMsg;
+    if(computerChoice === 'Ball'){
+    resultMsg =`   COMPUTER IS win `;
+    }else if (computerChoice === 'bat'){
+       resultMsg=` user is win  `;
+    }else if(computerChoice === 'stump'){
+       resultMsg=` ti's is a tie `;
+    }
+     alert(`you have chosen stump .computerChoice is  ${computerChoiceMsg} and ${resultMsg}`);
+    
+    
+    
+    ">STUMP</button>
+    <script src="codes.js"></script>
+</body>
+</html>
